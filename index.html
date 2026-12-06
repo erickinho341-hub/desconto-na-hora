@@ -900,14 +900,24 @@
           img: "https://http2.mlstatic.com/D_Q_NP_2X_625354-MLB110898797460_052026-B-conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.jpeg" },
         { slug: "air-fryer-elgin-cinq-fry-5l", cat: "casa", store: "Shopee", brand: "Elgin",
           name: "Air Fryer Fritadeira Elétrica 5L Elgin Cinq Fry 1500W — Preta",
-          price: 288.70, sale: 232.75, note: "Loja oficial Elgin · 127V em estoque",
+          price: 288.70, sale: 237.50, note: "Loja oficial Elgin · 127V em estoque",
           url: "https://shopee.com.br/Air-Fryer-Fritadeira-El%C3%A9trica-5L-Elgin-Cinq-Fry-1500W-Preta-i.342086228.45612021398?utm_source=an_18324861348",
           img: "https://down-br.img.susercontent.com/file/br-11134207-820mh-mpayy5tkqr5v08" },
         { slug: "kit-ferramentas-46-pecas", cat: "ferramentas", store: "Shopee", brand: "Genérico",
           name: "Kit de Ferramentas 46 Peças — Jogo de Soquetes com Chave Catraca Reversível e Maleta",
           price: 90.29, sale: 25.69, note: "10 mil vendidos · avaliação 4,8",
           url: "https://shopee.com.br/Kit-De-Ferramentas-46-Pe%C3%A7as-Jogo-De-Soquetes-Chave-Catraca-Revers%C3%ADvel-Com-Maleta-Jogo-De-Ferramentas-Completo-i.372103398.20597664676?utm_source=an_18324861348",
-          img: "https://down-br.img.susercontent.com/file/sg-11134201-821fq-mgs1hrqxeyof25" }
+          img: "https://down-br.img.susercontent.com/file/sg-11134201-821fq-mgs1hrqxeyof25" },
+        { slug: "cortina-blackout-voil-xadrez", cat: "casa", store: "Shopee", brand: "Portal das Cortinas",
+          name: "Cortina Blackout PVC com Voil Xadrez",
+          price: 80.00, sale: 46.40, note: "Loja PORTAL DAS CORTINAS · em estoque",
+          url: "https://shopee.com.br/Cortina-Blackout-PVC-com-Voil-Xadrez-3-00-x-2-60-2-80-x-1-70-2-00-x-1-40-i.338167979.11587028509?utm_source=an_18324861348",
+          img: "https://down-br.img.susercontent.com/file/031f6e7d596c7e4c3110ce6012d15bf1" },
+        { slug: "smartwatch-d20-pro-y68", cat: "tech", store: "Shopee", brand: "D20 Pro",
+          name: "Smartwatch D20 Pro Y68 Relógio Inteligente Bluetooth Resistente à Água com Batimentos",
+          price: 56.38, sale: 21.99, note: "Loja COCONUT SHOP · em estoque",
+          url: "https://shopee.com.br/Smartwatch-D20-Pro-Y68-Rel%C3%B3gio-Inteligente-Bluetooth-Resistente-%C3%81gua-Batimentos-i.1074025557.21999851387?utm_source=an_18324861348",
+          img: "https://down-br.img.susercontent.com/file/sg-11134201-824jl-meeqoaihv5s68f" }
       ];
       PRODUCTS.forEach(function (p) { p.off = Math.round((1 - p.sale / p.price) * 100); });
       var bySlug = {};
@@ -1005,7 +1015,7 @@
         var waText = encodeURIComponent("🔥 *" + p.name + "*\n💸 De " + fmt.format(p.price) + " por *" + fmt.format(p.sale) + "*\n🏪 " + p.store + "\n🛒 " + p.url);
         return "<article class='card'>" +
           "<a href='" + esc(p.url) + "' target='_blank' rel='noopener' style='text-decoration:none;color:inherit' data-card='" + p.slug + "'>" +
-            "<div class='card-img'><img src='" + esc(p.img) + "' alt='" + esc(p.name) + "' loading='lazy' />" +
+            "<div class='card-img'><img src='" + esc(p.img) + "'  alt='" + esc(p.name) + "' loading='lazy' />" +
             (p.off > 0 ? "<span class='badge-off'>-" + p.off + "%</span>" : "") + "</div>" +
             "<div class='card-body'>" +
               "<span class='store-tag'>" + esc(p.store) + "</span>" +
@@ -1090,7 +1100,7 @@
 
       function relProductHTML(p) {
         return "<a class='rel-product' href='" + esc(p.url) + "' target='_blank' rel='noopener' data-rel='" + p.slug + "'>" +
-          "<img src='" + esc(p.img) + "' alt='" + esc(p.name) + "' loading='lazy' />" +
+          "<img src='" + esc(p.img) + "'  alt='" + esc(p.name) + "' loading='lazy' />" +
           "<span><b>" + esc(p.name) + "</b><span class='rp-price'>" + fmt.format(p.sale) + "</span> · " + esc(p.store) + " · -" + p.off + "%</span>" +
           "<span class='rp-go'>Ver →</span></a>";
       }
