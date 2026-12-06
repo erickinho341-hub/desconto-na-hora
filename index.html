@@ -432,7 +432,6 @@
                   <li><span class="coupon-code">GARANTIDO</span><span class="coupon-desc">30% OFF em produtos selecionados (mín. R$ 29, desconto máx. R$ 500)</span><button class="coupon-copy" type="button" data-coupon="GARANTIDO">Copiar</button></li>
                   <li><span class="coupon-code">OFFPRAVC30</span><span class="coupon-desc">30% OFF em produtos selecionados (mín. R$ 1, desconto máx. R$ 500)</span><button class="coupon-copy" type="button" data-coupon="OFFPRAVC30">Copiar</button></li>
                   <li><span class="coupon-code">PEGAESSA30</span><span class="coupon-desc">30% OFF em produtos selecionados (mín. R$ 1, desconto máx. R$ 500)</span><button class="coupon-copy" type="button" data-coupon="PEGAESSA30">Copiar</button></li>
-                  <li><span class="coupon-code">PEGUEISEU30</span><span class="coupon-desc">30% OFF em produtos selecionados (mín. R$ 1, desconto máx. R$ 500)</span><button class="coupon-copy" type="button" data-coupon="PEGUEISEU30">Copiar</button></li>
                   <li><span class="coupon-code">LEVEAGORA</span><span class="coupon-desc">25% OFF em produtos selecionados (mín. R$ 29, desconto máx. R$ 500)</span><button class="coupon-copy" type="button" data-coupon="LEVEAGORA">Copiar</button></li>
                   <li><span class="coupon-code">SOECONOMIA25</span><span class="coupon-desc">25% OFF em produtos selecionados (mín. R$ 1, desconto máx. R$ 500)</span><button class="coupon-copy" type="button" data-coupon="SOECONOMIA25">Copiar</button></li>
                   <li><span class="coupon-code">SEUFAVORITO25</span><span class="coupon-desc">25% OFF em produtos selecionados (desconto máx. R$ 500, válido até 28/12/2026)</span><button class="coupon-copy" type="button" data-coupon="SEUFAVORITO25">Copiar</button></li>
@@ -899,7 +898,16 @@
           price: 299.00, sale: 170.05, pix: true, note: "ou R$ 179 em outros meios · Loja oficial Essenza Di Chef",
           url: "https://www.mercadolivre.com.br/conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores/up/MLBU1160699362?matt_tool=30644098&matt_word=huer3309792",
           img: "https://http2.mlstatic.com/D_Q_NP_2X_625354-MLB110898797460_052026-B-conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.jpeg" },
-
+        { slug: "air-fryer-elgin-cinq-fry-5l", cat: "casa", store: "Shopee", brand: "Elgin",
+          name: "Air Fryer Fritadeira Elétrica 5L Elgin Cinq Fry 1500W — Preta",
+          price: 288.70, sale: 232.75, note: "Loja oficial Elgin · 127V em estoque",
+          url: "https://shopee.com.br/Air-Fryer-Fritadeira-El%C3%A9trica-5L-Elgin-Cinq-Fry-1500W-Preta-i.342086228.45612021398?utm_source=an_18324861348",
+          img: "https://down-br.img.susercontent.com/file/br-11134207-820mh-mpayy5tkqr5v08" },
+        { slug: "kit-ferramentas-46-pecas", cat: "ferramentas", store: "Shopee", brand: "Genérico",
+          name: "Kit de Ferramentas 46 Peças — Jogo de Soquetes com Chave Catraca Reversível e Maleta",
+          price: 90.29, sale: 25.69, note: "10 mil vendidos · avaliação 4,8",
+          url: "https://shopee.com.br/Kit-De-Ferramentas-46-Pe%C3%A7as-Jogo-De-Soquetes-Chave-Catraca-Revers%C3%ADvel-Com-Maleta-Jogo-De-Ferramentas-Completo-i.372103398.20597664676?utm_source=an_18324861348",
+          img: "https://down-br.img.susercontent.com/file/sg-11134201-821fq-mgs1hrqxeyof25" }
       ];
       PRODUCTS.forEach(function (p) { p.off = Math.round((1 - p.sale / p.price) * 100); });
       var bySlug = {};
