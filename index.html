@@ -359,7 +359,30 @@
       .coupon-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
       .btn-wa { box-shadow: 0 6px 18px rgba(15,92,63,.28); }
     </style>
-  </head>
+  <style>
+  /* Remodelagem visual 07/12 09:15 — hero verde escuro, header sólido, CTA laranja */
+  header.site { background:#0a4630; border-bottom:0; }
+  header.site .logo, header.site .logo b { color:#fff; }
+  header.site .logo small { color:#cdeeda; }
+  header.site .logo-mark { background:#ea580c; }
+  header.site nav.main a { color:#d8efe2; }
+  header.site nav.main a:hover { background:rgba(255,255,255,.14); color:#fff; }
+  header.site nav.main a.active { background:#fff; color:#0a4630; }
+  .hero { background:linear-gradient(135deg,#0a4630,#0f5c3f 55%,#127a4d); border-radius:24px; padding:36px; margin-top:24px; color:#fff; }
+  .hero-text h1 { color:#fff; }
+  .hero-text h1 .hl { color:#fdba74; }
+  .hero p.lead { color:#d8efe2; }
+  .hero .hero-stats { border-top:1px solid rgba(255,255,255,.22); }
+  .hero .hero-stats div { background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.18); }
+  .hero .hero-stats div b { color:#fff; }
+  .hero .hero-stats div span { color:#cdeeda; }
+  .hero .btn-wa { background:#ea580c; box-shadow:0 6px 18px rgba(234,88,12,.35); }
+  .hero .btn-wa:hover { background:#c2410c; }
+  .hero .btn-ghost { background:rgba(255,255,255,.12); color:#fff; border-color:rgba(255,255,255,.35); }
+  .sec-head h2 { border-left:6px solid #ea580c; padding-left:12px; }
+  @media (max-width:760px){ .hero { padding:24px 20px; grid-template-columns:1fr; gap:24px; } }
+</style>
+</head>
   <body>
     <header class="site">
       <div class="wrap header-in">
