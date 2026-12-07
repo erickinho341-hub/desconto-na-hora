@@ -1109,7 +1109,7 @@
         var waText = encodeURIComponent("🔥 *" + p.name + "*\n💸 De " + fmt.format(p.price) + " por *" + fmt.format(p.sale) + "*\n🏪 " + p.store + "\n🛒 " + p.url);
         return "<article class='card'>" +
           "<a href='" + esc(p.url) + "' target='_blank' rel='noopener' style='text-decoration:none;color:inherit' data-card='" + p.slug + "'>" +
-            "<div class='card-img'><img src='esc(p.img)' alt='" + esc(p.name) + "' loading='lazy' />" +
+            "<div class='card-img'><img src='" + esc(p.img) + "' alt='" + esc(p.name) + "' loading='lazy' />" +
             (p.off > 0 ? "<span class='badge-off'>-" + p.off + "%</span>" : "") + "</div>" +
             "<div class='card-body'>" +
               "<span class='store-tag'>" + esc(p.store) + "</span>" +
@@ -1194,7 +1194,7 @@
 
       function relProductHTML(p) {
         return "<a class='rel-product' href='" + esc(p.url) + "' target='_blank' rel='noopener' data-rel='" + p.slug + "'>" +
-          "<img src='esc(p.img)' alt='" + esc(p.name) + "' loading='lazy' />" +
+          "<img src='" + esc(p.img) + "' alt='" + esc(p.name) + "' loading='lazy' />" +
           "<span><b>" + esc(p.name) + "</b><span class='rp-price'>" + fmt.format(p.sale) + "</span> · " + esc(p.store) + " · -" + p.off + "%</span>" +
           "<span class='rp-go'>Ver →</span></a>";
       }
