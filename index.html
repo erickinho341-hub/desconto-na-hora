@@ -753,7 +753,7 @@
       };
 
       /* ================= OFERTAS (conferidas em 06/12/2026) ================= */
-      var CATEGORIES = { tech: "Tecnologia", casa: "Casa e Cozinha", moda: "Moda", beleza: "Beleza", ferramentas: "Ferramentas", clima: "Ar-condicionado e Climatização" };
+      var CATEGORIES = { tech: "Tecnologia", casa: "Casa e Cozinha", moda: "Moda", beleza: "Beleza", ferramentas: "Ferramentas", clima: "Ar-condicionado e Climatização", esporte: "Esporte" };
       var PRODUCTS = [
         { slug: "smartwatch", cat: "tech", store: "Magazine Luiza", brand: "01Smart",
           name: "Smartwatch 01Smart — Compatível com Samsung e Xiaomi",
@@ -932,7 +932,47 @@
           name: "Combo de Cozinha Madesa Emilly Top Completa Branco com Balcão e Armário",
           price: 905.87, sale: 485.09, pix: true, note: "Preço no Pix com cupom · sem cupom: R$ 664,99 no Pix",
           url: "https://www.mercadolivre.com.br/combo-de-cozinha-madesa-emilly-top-completa-branco-com-balcao-e-armario/p/MLB27445489?matt_tool=30644098&matt_word=huer3309792",
-          img: "https://i.promobit.com.br/168/655486803717965954979129502351.png" }
+          img: "https://i.promobit.com.br/168/655486803717965954979129502351.png" },
+        { slug: "galaxy-fit-3", cat: "tech", store: "Mercado Livre", brand: "Samsung",
+          name: "Smartwatch Samsung Galaxy Fit 3",
+          price: 399.00, sale: 242.00,
+          url: "https://www.mercadolivre.com.br/samsung-galaxy-fit-3-smartwatch-grafite-tela-amoled-16-bluetooth-monitor-cardiaco-bateria-longa-duracao-resistente/p/MLB82756975?matt_tool=30644098&matt_word=huer3309792",
+          img: "https://i.promobit.com.br/168/833440464017966025735015207647.png" },
+        { slug: "creme-kokeshi", cat: "beleza", store: "Mercado Livre", brand: "Kokeshi",
+          name: "Creme Gel Hidratante Facial Pele Plena Kokeshi",
+          price: 31.90, sale: 20.80,
+          url: "https://www.mercadolivre.com.br/creme-gel-hidratante-facial-pele-plena-kokeshi-para-tipo-de-pele-com-rosa-mosqueta-e-oleo-de-girassol-ozonizado/p/MLB28957736?matt_tool=30644098&matt_word=huer3309792",
+          img: "https://i.promobit.com.br/168/289332932717966022129930600181.png" },
+        { slug: "natura-essencial-desejos", cat: "beleza", store: "Mercado Livre", brand: "Natura",
+          name: "Deo Parfum Natura Essencial Desejos Masculino 100ml",
+          price: 299.90, sale: 179.94,
+          url: "https://www.mercadolivre.com.br/deo-parfum-natura-essencial-desejos-masculino-100ml/p/MLB61059121?matt_tool=30644098&matt_word=huer3309792",
+          img: "https://i.promobit.com.br/168/760489087417966021049228010389.png" },
+        { slug: "kit-ferramentas-titanium-11", cat: "ferramentas", store: "Mercado Livre", brand: "MBC Ferramentas",
+          name: "Kit Jogo de Ferramentas Aço Carbono Titanium 11 Peças",
+          price: 29.90, sale: 21.88,
+          url: "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas/p/MLB78796303?matt_tool=30644098&matt_word=huer3309792",
+          img: "https://i.promobit.com.br/168/282558099817966020486387845667.png" },
+        { slug: "tv-semp-65-4k", cat: "tech", store: "Mercado Livre", brand: "Semp TCL",
+          name: "Smart TV Semp 65\" 4K Roku TV 65S62R LED HDR10 Dolby Audio",
+          price: 5499.00, sale: 3399.00,
+          url: "https://www.mercadolivre.com.br/smart-tv-semp-65-polegadas-led-4k-s62r-roku-tv-wi-fi-hdr10-dolby-audio-brilho-ate-280-nits-65s62r/p/MLB79109920?matt_tool=30644098&matt_word=huer3309792",
+          img: "https://i.promobit.com.br/168/207462284717966013138603487795.png" },
+        { slug: "cama-box-prime-colchoes", cat: "casa", store: "Shopee", brand: "Prime Colchões",
+          name: "Cama Box Casal + Colchão de Molas Prime Colchões Classic Superlastic 138x188x64",
+          price: 1023.41, sale: 800.31,
+          url: "https://shopee.com.br/product/1206633546/22394558289?utm_source=an_18324861348",
+          img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mg4jntx3n2md62" },
+        { slug: "kit-selagem-organica", cat: "beleza", store: "Shopee", brand: "GV Cosméticos",
+          name: "Kit Selagem Orgânica + Hidratação + Brilho Máximo",
+          price: 158.64, sale: 69.80,
+          url: "https://shopee.com.br/product/711956222/19608449740?utm_source=an_18324861348",
+          img: "https://down-br.img.susercontent.com/file/br-11134207-820lm-mm7xaox9fr402d" },
+        { slug: "creatina-soldiers-150g", cat: "esporte", store: "Shopee", brand: "Soldiers Nutrition",
+          name: "Creatina Monohidratada em Pó 100% Pura Importada 150g — Soldiers Nutrition",
+          price: 117.50, sale: 32.90,
+          url: "https://shopee.com.br/product/347988064/9212570285?utm_source=an_18324861348",
+          img: "https://i.promobit.com.br/168/876180261117965887699521005585.jpg" }
       ];
       PRODUCTS.forEach(function (p) { p.off = Math.round((1 - p.sale / p.price) * 100); });
       var bySlug = {};
@@ -1030,7 +1070,7 @@
         var waText = encodeURIComponent("🔥 *" + p.name + "*\n💸 De " + fmt.format(p.price) + " por *" + fmt.format(p.sale) + "*\n🏪 " + p.store + "\n🛒 " + p.url);
         return "<article class='card'>" +
           "<a href='" + esc(p.url) + "' target='_blank' rel='noopener' style='text-decoration:none;color:inherit' data-card='" + p.slug + "'>" +
-            "<div class='card-img'><img src='esc(p.img)' alt='" + esc(p.name) + "' loading='lazy' />" +
+            "<div class='card-img'><img src='assets/" + p.slug + ".jpg' alt='" + esc(p.name) + "' loading='lazy' />" +
             (p.off > 0 ? "<span class='badge-off'>-" + p.off + "%</span>" : "") + "</div>" +
             "<div class='card-body'>" +
               "<span class='store-tag'>" + esc(p.store) + "</span>" +
@@ -1115,7 +1155,7 @@
 
       function relProductHTML(p) {
         return "<a class='rel-product' href='" + esc(p.url) + "' target='_blank' rel='noopener' data-rel='" + p.slug + "'>" +
-          "<img src='esc(p.img)' alt='" + esc(p.name) + "' loading='lazy' />" +
+          "<img src='assets/" + p.slug + ".jpg' alt='" + esc(p.name) + "' loading='lazy' />" +
           "<span><b>" + esc(p.name) + "</b><span class='rp-price'>" + fmt.format(p.sale) + "</span> · " + esc(p.store) + " · -" + p.off + "%</span>" +
           "<span class='rp-go'>Ver →</span></a>";
       }
