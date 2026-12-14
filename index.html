@@ -193,6 +193,12 @@
         font: inherit; font-weight: 500; font-size: .88rem; min-height: 2.5rem;
       }
       .btn-share:hover { border-color: var(--brand); background: var(--brand-light); }
+      .btn-copy {
+        width: 100%; border-radius: 10px; border: 1px solid var(--brand);
+        background: var(--brand); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px;
+        font: inherit; font-weight: 600; font-size: .88rem; min-height: 2.5rem; margin-top: 8px;
+      }
+      .btn-copy:hover { background: var(--brand-dark); }
       .empty-msg { color: var(--ink-soft); font-weight: 500; padding: 26px 0; }
 
       /* ---------- Cupons ---------- */
@@ -438,7 +444,7 @@
               <h2>Ofertas de hoje</h2>
               <p>Preço bom, loja conhecida e link direto para a página do produto.</p>
             </div>
-            <p class="updated-note">Site atualizado em 13 de dezembro de 2026 (preços conferidos em 13/12/2026; 7 ofertas novas no topo — 3 do Mercado Livre e 4 da Shopee)</p>
+            <p class="updated-note">Site atualizado em 14 de dezembro de 2026 (cupons novos do Mercado Livre: OFERTINHASML e ECONOMIZE; preços conferidos em 13/12/2026)</p>
 
             <div class="filters">
               <div class="chip-row" id="cat-chips" role="group" aria-label="Filtrar por categoria"></div>
@@ -466,10 +472,28 @@
             <div class="coupon-group">
               <div class="coupon-group-head">
                 <h3>Mercado Livre</h3>
-                <span class="coupon-count">96 cupons</span>
+                <span class="coupon-count">98 cupons</span>
               </div>
               <p class="validity">Aplique no carrinho antes de fechar a compra</p>
               <div class="coupon-cards">
+              <article class="coupon-card">
+                <p class="coupon-off">8% OFF</p>
+                <p class="coupon-desc">8% OFF em Automotivo (desconto máx. R$ 20, válido até 18/12/2026)</p>
+                <p class="coupon-valid">Válido até 18/12/2026</p>
+                <div class="coupon-foot">
+                  <span class="coupon-code">OFERTINHASML</span>
+                  <button class="coupon-copy" type="button" data-coupon="OFERTINHASML">Copiar código</button>
+                </div>
+              </article>
+              <article class="coupon-card">
+                <p class="coupon-off">30% OFF</p>
+                <p class="coupon-desc">30% OFF em Esportes, Saúde e mais (válido até 24/12/2026)</p>
+                <p class="coupon-valid">Válido até 24/12/2026</p>
+                <div class="coupon-foot">
+                  <span class="coupon-code">ECONOMIZE</span>
+                  <button class="coupon-copy" type="button" data-coupon="ECONOMIZE">Copiar código</button>
+                </div>
+              </article>
               <article class="coupon-card">
                 <p class="coupon-off">12% OFF</p>
                 <p class="coupon-desc">12% OFF em Brinquedos e bebês (mín. R$ 129, desconto máx. R$ 50, válido até 18/12/2026)</p>
@@ -2585,7 +2609,7 @@
             "</div></a>" +
           "<div style='padding:0 16px 16px'><button class='btn-share' type='button' data-share='" + p.slug + "' title='Enviar esta oferta no WhatsApp' aria-label='Enviar esta oferta no WhatsApp'>" +
             "<svg width='16' height='16' viewBox='0 0 24 24' fill='currentColor' aria-hidden='true'><path d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.7-1-4-1.6-6.5-5.6-6.7-5.9-.2-.3-1.6-2.1-1.6-4s.9-2.8 1.3-3.2c.4-.4.9-.5 1.2-.5h.9c.3 0 .7 0 1 1.2l.4 1c.1.3.1.6 0 .9l-.5.7-.5.6c-.2.2-.3.4-.1.8.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.4.2.6.1.8-.1l1-1.2c.3-.3.5-.3.9-.1l2.1 1c.4.2.7.3.8.5 0 .1 0 .7-.2 1.2Z'/></svg>" +
-            "Compartilhar no WhatsApp</button></div>" +
+            "Compartilhar no WhatsApp</button><button class='btn-copy' type='button' data-copy-offer='" + p.slug + "' title='Copiar o texto do anúncio para colar no WhatsApp' aria-label='Copiar o texto do anúncio'>Copiar anúncio</button></div>" +
           "<span hidden data-wa='" + waText + "'></span>" +
         "</article>";
       }
@@ -2643,6 +2667,27 @@
         var p = bySlug[b.getAttribute("data-share")];
         var text = "🔥 *" + p.name + "*\n💸 De " + fmt.format(p.price) + " por *" + fmt.format(p.sale) + "*\n🏪 " + p.store + "\n🛒 " + p.url;
         window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank", "noopener");
+      });
+
+      grid.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-copy-offer]");
+        if (!b) return;
+        e.preventDefault();
+        var p = bySlug[b.getAttribute("data-copy-offer")];
+        var lines = [p.name.toUpperCase(), "✅ " + p.name];
+        if (p.price > p.sale) lines.push("DE ~" + fmt.format(p.price) + "~");
+        lines.push("🔥POR " + fmt.format(p.sale) + (p.pix ? " no Pix" : "") + " 🔥", "🔗 " + p.url, "_Loja Oficial_", "*anúncio*");
+        var text = lines.join("\n");
+        function done() { showToast("Anúncio copiado! É só colar no WhatsApp. ✅"); }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          try { document.execCommand("copy"); done(); } catch (err) { showToast("Não consegui copiar automaticamente — selecione o texto e copie manualmente."); }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+        } else { fallback(); }
       });
 
       document.getElementById("stat-count").textContent = PRODUCTS.length;
