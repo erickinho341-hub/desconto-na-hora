@@ -193,6 +193,12 @@
         font: inherit; font-weight: 500; font-size: .88rem; min-height: 2.5rem;
       }
       .btn-share:hover { border-color: var(--brand); background: var(--brand-light); }
+      .btn-copy {
+        width: 100%; border-radius: 10px; border: 1px solid var(--brand);
+        background: var(--brand); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px;
+        font: inherit; font-weight: 600; font-size: .88rem; min-height: 2.5rem; margin-top: 8px;
+      }
+      .btn-copy:hover { background: var(--brand-dark); }
       .empty-msg { color: var(--ink-soft); font-weight: 500; padding: 26px 0; }
 
       /* ---------- Cupons ---------- */
@@ -358,13 +364,7 @@
       .coupon-card { transition: transform .2s ease, box-shadow .2s ease; }
       .coupon-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
       .btn-wa { box-shadow: 0 6px 18px rgba(15,92,63,.28); }
-          .btn-copy {
-        width: 100%; border-radius: 10px; border: 1px solid var(--brand);
-        background: var(--brand); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px;
-        font: inherit; font-weight: 600; font-size: .88rem; min-height: 2.5rem; margin-top: 8px;
-      }
-      .btn-copy:hover { background: var(--brand-dark); }
-</style>
+    </style>
 
 
 <style id="repaginada-css">
@@ -2077,6 +2077,9 @@ footer.site .foot-grid nav a:hover{color:#fff}
       /* ================= OFERTAS (conferidas em 13/12/2026) ================= */
       var CATEGORIES = { tech: "Tecnologia", casa: "Casa e Cozinha", moda: "Moda", beleza: "Beleza", ferramentas: "Ferramentas", clima: "Ar-condicionado e Climatização", esporte: "Esporte" };
       var PRODUCTS = [
+        { slug: "cooler-processador-pichau-sage-v3-argb-120mm-branco", cat: "tech", store: "Shopee", brand: "Pichau", name: "Cooler Para Processador Pichau Sage V3, ARGB, 120mm, Branco, PG-SGEWH-V03", price: 278.77, sale: 150.96, url: "https://shopee.com.br/Cooler-Para-Processador-Pichau-Sage-V3-ARGB-120mm-Branco-PG-SGEWH-V03-i.627750190.23794009910?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9u52pimc2ded8", useRemoteImg: true },
+        { slug: "baggio-cafe-cappuccino-200g", cat: "casa", store: "Shopee", brand: "Baggio Café", name: "Baggio Café Cappuccino - 200g", price: 19.90, sale: 19.90, url: "https://shopee.com.br/product/1321479779/23098950078?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf9msleucgef3c", useRemoteImg: true },
+        { slug: "memoria-ram-notebook-ddr4-8gb-3200mhz-kingston-sodimm", cat: "tech", store: "Shopee", brand: "Kingston", name: "Memória RAM Para Notebook DDR4 8gb 3200Mhz Kingston Sodimm Preto", price: 501.27, sale: 376.20, url: "https://shopee.com.br/Mem%C3%B3ria-RAM-Para-Notebook-DDR4-8gb-3200Mhz-Kingston-Sodimm-Preto-i.415184329.22198558430?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ma490e05z4apd7", useRemoteImg: true },
         { slug: "guarda-chuva-gancho-automatico-dobravel-protecao-uv", cat: "casa", store: "Shopee", name: "Guarda-Chuva com Gancho Automático Dobrável Proteção UV Resistente para o Dia a Dia", price: 69.96, sale: 34.98, url: "https://shopee.com.br/Guarda-Chuva-com-Gancho-Autom%C3%A1tico-Dobr%C3%A1vel-Prote%C3%A7%C3%A3o-UV-Resistente-para-o-Dia-a-Dia-i.673969577.58268506158?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/sg-11134201-825aw-mtb89zrwzcw686", useRemoteImg: true },
         { slug: "kit-10-livrinhos-educativo-colorir-lembrancinha", cat: "casa", store: "Shopee", name: "Kit 10 Livrinhos Revistinha Educativo de Colorir Kit Lembrancinha Festa Infantil", price: 19.98, sale: 10.99, url: "https://shopee.com.br/Kit-10-Livrinhos-Revistinha-Educativo-de-Colorir-Kit-Lembrancinha-Festa-Infantil-i.1046010418.22094708250?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134224-81z1k-mgocpayx3nr46d", useRemoteImg: true },
         { slug: "bebida-funcional-sede-social-carisma-310ml", cat: "casa", store: "Shopee", name: "Bebida Funcional SEDE Social & Carisma 310ml", price: 11.28, sale: 10.49, url: "https://shopee.com.br/product/1676555041/58263433575?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/sg-11134201-825ag-mvw5ldtzprsyb2", useRemoteImg: true },
@@ -2969,7 +2972,6 @@ footer.site .foot-grid nav a:hover{color:#fff}
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
       });
-
 
       document.getElementById("stat-count").textContent = PRODUCTS.length;
 
