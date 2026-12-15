@@ -2122,6 +2122,9 @@ footer.site .foot-grid nav a:hover{color:#fff}
       /* ================= OFERTAS (conferidas em 13/12/2026) ================= */
       var CATEGORIES = { tech: "Tecnologia", casa: "Casa e Cozinha", moda: "Moda", beleza: "Beleza", ferramentas: "Ferramentas", clima: "Ar-condicionado e Climatização", esporte: "Esporte" };
       var PRODUCTS = [
+        { slug: "kit-chave-fenda-magnetica-multifuncional-24pcs", cat: "ferramentas", store: "Shopee", name: "Kit De Chave De Fenda Magnética Multifuncional 24pcs", price: 14.98, sale: 14.98, url: "https://shopee.com.br/Kit-24Pcs-Chave-De-Fenda-Magn%C3%A9tica-Multifuncional-i.1232299933.50952944620?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-820ls-mlfaq3do6w3p94", useRemoteImg: true },
+        { slug: "barbeador-philco-prova-dagua-bivolt-pba08", cat: "beleza", store: "Shopee", brand: "Philco", name: "Barbeador Philco À prova d’água Bivolt PBA08", price: 79.90, sale: 79.90, url: "https://shopee.com.br/Barbeador-Philco-%C3%80-prova-d%E2%80%99%C3%A1gua-Bivolt-PBA08-i.811034337.23693392051?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/sg-11134201-825b2-mw0g6qa66lfo5d", useRemoteImg: true },
+        { slug: "gabinete-gamer-aquario-acegeek-mercury-r425", cat: "tech", store: "Shopee", brand: "Acegeek", name: "Gabinete Gamer Aquário Acegeek Mercury R425, Mid-Tower, Lateral de Vidro, Preto, AG-MERCURY-R425-BK", price: 330.00, sale: 330.00, url: "https://shopee.com.br/Gabinete-Gamer-Aqu%C3%A1rio-Acegeek-Mercury-R425-Mid-Tower-Lateral-de-Vidro-Preto-AG-MERCURY-R425-BK-i.627750190.22693159774?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/sg-11134201-7rdxd-ly0wt8yi5ua231", useRemoteImg: true },
         { slug: "cooler-processador-pichau-sage-v3-argb-120mm-branco", cat: "tech", store: "Shopee", brand: "Pichau", name: "Cooler Para Processador Pichau Sage V3, ARGB, 120mm, Branco, PG-SGEWH-V03", price: 278.77, sale: 150.96, url: "https://shopee.com.br/Cooler-Para-Processador-Pichau-Sage-V3-ARGB-120mm-Branco-PG-SGEWH-V03-i.627750190.23794009910?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9u52pimc2ded8", useRemoteImg: true },
         { slug: "baggio-cafe-cappuccino-200g", cat: "casa", store: "Shopee", brand: "Baggio Café", name: "Baggio Café Cappuccino - 200g", price: 19.90, sale: 19.90, url: "https://shopee.com.br/product/1321479779/23098950078?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf9msleucgef3c", useRemoteImg: true },
         { slug: "memoria-ram-notebook-ddr4-8gb-3200mhz-kingston-sodimm", cat: "tech", store: "Shopee", brand: "Kingston", name: "Memória RAM Para Notebook DDR4 8gb 3200Mhz Kingston Sodimm Preto", price: 501.27, sale: 376.20, url: "https://shopee.com.br/Mem%C3%B3ria-RAM-Para-Notebook-DDR4-8gb-3200Mhz-Kingston-Sodimm-Preto-i.415184329.22198558430?utm_source=an_18324861348", img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ma490e05z4apd7", useRemoteImg: true },
@@ -2987,15 +2990,6 @@ footer.site .foot-grid nav a:hover{color:#fff}
       });
       document.getElementById("search").addEventListener("input", function (e) { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
       document.getElementById("sort").addEventListener("change", function (e) { state.sort = e.target.value; renderGrid(); });
-
-      grid.addEventListener("click", function (e) {
-        var b = e.target.closest("[data-share]");
-        if (!b) return;
-        e.preventDefault();
-        var p = bySlug[b.getAttribute("data-share")];
-        var text = "🔥 *" + p.name + "*\n💸 De " + fmt.format(p.price) + " por *" + fmt.format(p.sale) + "*\n🏪 " + p.store + "\n🛒 " + p.url;
-        window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank", "noopener");
-      });
 
       grid.addEventListener("click", function (e) {
         var b = e.target.closest("[data-share]");
