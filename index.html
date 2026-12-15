@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="Desconto na Hora: ofertas e cupons do Mercado Livre e da Shopee — tecnologia, casa, moda e beleza — com canal no WhatsApp para você não perder nenhuma promoção." />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23FF8C1A%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2738%27 font-family=%27Arial,sans-serif%27 font-weight=%27bold%27 fill=%27white%27 text-anchor=%27middle%27%3E%25%3C/text%3E%3C/svg%3E" />
     <title>Desconto na Hora — Ofertas do Mercado Livre e da Shopee</title>
     <link rel="canonical" href="https://ofertadescontonahora.com.br/" />
-    <meta name="theme-color" content="#0f5c3f" />
+    <meta name="theme-color" content="#0B3D2E" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Desconto na Hora" />
     <meta property="og:title" content="Desconto na Hora — Ofertas do Mercado Livre e da Shopee" />
@@ -20,7 +20,7 @@
     <!-- Google AdSense: após aprovação, cole aqui o script do Google (ca-pub-...) e informe o mesmo código em CONFIG.adsenseClient no fim da página. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <style>
       :root {
         --bg: #f8f7f4;
@@ -365,28 +365,193 @@
       .coupon-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
       .btn-wa { box-shadow: 0 6px 18px rgba(15,92,63,.28); }
     </style>
-  <style>
-  /* Remodelagem visual 07/12 09:15 — hero verde escuro, header sólido, CTA laranja */
-  header.site { background:#0a4630; border-bottom:0; }
-  header.site .logo, header.site .logo b { color:#fff; }
-  header.site .logo small { color:#cdeeda; }
-  header.site .logo-mark { background:#ea580c; }
-  header.site nav.main a { color:#d8efe2; }
-  header.site nav.main a:hover { background:rgba(255,255,255,.14); color:#fff; }
-  header.site nav.main a.active { background:#fff; color:#0a4630; }
-  .hero { background:linear-gradient(135deg,#0a4630,#0f5c3f 55%,#127a4d); border-radius:24px; padding:36px; margin-top:24px; color:#fff; }
-  .hero-text h1 { color:#fff; }
-  .hero-text h1 .hl { color:#fdba74; }
-  .hero p.lead { color:#d8efe2; }
-  .hero .hero-stats { border-top:1px solid rgba(255,255,255,.22); }
-  .hero .hero-stats div { background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.18); }
-  .hero .hero-stats div b { color:#fff; }
-  .hero .hero-stats div span { color:#cdeeda; }
-  .hero .btn-wa { background:#ea580c; box-shadow:0 6px 18px rgba(234,88,12,.35); }
-  .hero .btn-wa:hover { background:#c2410c; }
-  .hero .btn-ghost { background:rgba(255,255,255,.12); color:#fff; border-color:rgba(255,255,255,.35); }
-  .sec-head h2 { border-left:6px solid #ea580c; padding-left:12px; }
-  @media (max-width:760px){ .hero { padding:24px 20px; grid-template-columns:1fr; gap:24px; } }
+
+
+<style id="repaginada-css">
+/* ===== Repaginada 15/12/2026 — visual claro e confiavel ===== */
+:root{
+  --bg:#f7f8f7; --surface:#ffffff; --surface-2:#f0f3f1;
+  --ink:#14201a; --ink-soft:#5a6a61; --line:#e3e9e5;
+  --brand:#0B3D2E; --brand-dark:#0B3D2E; --brand-hover:#0e4d3a;
+  --brand-light:#e8f3ee;
+  --accent:#FF8C1A; --accent-hover:#f57f0a; --accent-ink:#2b1600;
+  --accent-soft:#fff4e8; --accent-text:#b35c00;
+  --wa:#128c4a; --wa-dark:#0e7a3f;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(11,61,46,.05),0 6px 20px rgba(11,61,46,.05);
+  --shadow-hover:0 4px 10px rgba(11,61,46,.08),0 16px 34px rgba(11,61,46,.10);
+}
+@media (prefers-color-scheme: dark){
+  /* Visual sempre claro (decisao da repaginada: fundo claro passa confianca) */
+  :root{
+    --bg:#f7f8f7; --surface:#ffffff; --surface-2:#f0f3f1;
+    --ink:#14201a; --ink-soft:#5a6a61; --line:#e3e9e5;
+    --brand:#0B3D2E; --brand-dark:#0B3D2E; --brand-light:#e8f3ee;
+    --accent:#FF8C1A; --accent-soft:#fff4e8;
+    --wa:#128c4a; --wa-dark:#0e7a3f;
+    --shadow:0 1px 2px rgba(11,61,46,.05),0 6px 20px rgba(11,61,46,.05);
+    --shadow-hover:0 4px 10px rgba(11,61,46,.08),0 16px 34px rgba(11,61,46,.10);
+  }
+  .coupon-copy,.coupon-copy:hover{color:#fff}
+  .wa-band{background:#0B3D2E}
+  .wa-msg{background:#ffffff;color:#1c2b1c}
+}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg)}
+h1,h2,h3,.logo b,.price-now,.coupon-off,.hero-stats div b{font-family:"Inter",system-ui,sans-serif}
+::selection{background:#ffe1c2}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(255,140,26,.55);outline-offset:2px}
+
+/* Header claro, busca em destaque, botao do canal */
+header.site{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 1px 8px rgba(11,61,46,.05)}
+.header-in{flex-wrap:wrap;gap:12px;padding:12px 0}
+.logo-mark{background:var(--accent);color:#fff;border-radius:12px;font-size:1.35rem}
+.logo b{color:var(--brand)}
+.logo small{color:var(--ink-soft)}
+.header-search{flex:1 1 240px;max-width:440px;position:relative}
+.header-search input[type="search"]{
+  width:100%;font:inherit;font-size:.95rem;padding:11px 16px 11px 42px;border-radius:999px;
+  border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);min-height:2.75rem;
+}
+.header-search input[type="search"]:focus{border-color:var(--accent);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(255,140,26,.25)}
+.header-search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--ink-soft);pointer-events:none}
+nav.main{margin-left:0}
+nav.main a{color:var(--ink-soft);padding:8px 10px}
+nav.main a:hover{background:var(--surface-2);color:var(--ink)}
+nav.main a.active{background:var(--brand-light);color:var(--brand);font-weight:700}
+.btn-wa-header{
+  display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;
+  font-weight:700;font-size:.92rem;padding:11px 18px;border-radius:999px;min-height:2.75rem;white-space:nowrap;
+  box-shadow:0 4px 14px rgba(18,140,74,.28);
+}
+.btn-wa-header:hover{background:var(--wa-dark);color:#fff}
+
+/* Hero curto e limpo */
+.hero{background:none;border-radius:0;padding:38px 0 10px;margin-top:0;color:var(--ink)}
+.hero-text h1{color:var(--ink);font-size:clamp(1.9rem,4vw,2.7rem)}
+.hero-text h1 .hl{color:var(--brand);box-shadow:inset 0 -.32em 0 #ffd9ae}
+.hero p.lead{color:var(--ink-soft)}
+.hero .btn-wa{background:var(--wa);box-shadow:0 6px 18px rgba(18,140,74,.28)}
+.hero .btn-wa:hover{background:var(--wa-dark)}
+.hero .btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+.hero .btn-ghost:hover{border-color:var(--brand)}
+.hero .hero-stats{border-top:1px solid var(--line)}
+.hero .hero-stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.hero .hero-stats div b{color:var(--brand)}
+.hero .hero-stats div span{color:var(--ink-soft)}
+.hero-featured{border-radius:20px}
+.hero-featured-body .label{color:var(--accent-text)}
+.hero-featured-prices .now{color:var(--brand)}
+.hero-featured-prices .off{background:var(--brand-light);color:var(--brand)}
+
+/* Barra de confianca */
+.trust-bar{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 4px;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);
+}
+.trust-item{display:flex;gap:12px;align-items:flex-start}
+.trust-ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--brand-light);color:var(--brand);display:grid;place-items:center}
+.trust-item b{display:block;font-size:.95rem;color:var(--ink);line-height:1.3}
+.trust-item span{font-size:.86rem;color:var(--ink-soft);line-height:1.45}
+
+/* Secoes */
+section.block{padding:32px 0}
+.sec-head h2{border-left:0;padding-left:0;color:var(--ink);position:relative;padding-bottom:8px}
+.sec-head h2::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:4px;border-radius:4px;background:var(--accent)}
+.updated-note{display:flex;align-items:center;gap:8px}
+.updated-note::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--wa)}
+
+/* Filtros: chips rolaveis */
+.filters{background:#fff;border-radius:18px;box-shadow:var(--shadow)}
+.chip{background:#fff;border:1.5px solid var(--line);font-weight:600}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-tools{justify-content:flex-end;align-items:center}
+.sort-label{font-size:.86rem;font-weight:600;color:var(--ink-soft)}
+.filter-tools select{flex:0 1 220px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px}
+.filter-tools input[type="search"]{background:#fff;border:1.5px solid var(--line);border-radius:999px}
+
+/* Cards de produto */
+.grid{grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.card:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.card-img{background:#fff;border-bottom:1px solid var(--surface-2)}
+.badge-off{background:var(--accent);color:var(--accent-ink);font-weight:800;padding:5px 10px}
+.store-tag{font-weight:700;letter-spacing:.04em;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-soft)}
+.store-tag.store-ml{background:#fff7cc;color:#6b5e00;border-color:#f0df7a}
+.store-tag.store-shopee{background:#fff0ec;color:#c73e1d;border-color:#ffd3c7}
+.card h3{color:var(--ink);font-weight:600}
+.price-old{font-size:.85rem}
+.price-now{color:var(--brand);font-weight:800}
+.price-now small{color:var(--wa);font-weight:700}
+.btn-offer{background:var(--accent);color:var(--accent-ink);font-weight:800;border-radius:12px;font-size:.97rem}
+.card:hover .btn-offer{background:var(--accent-hover)}
+.btn-share,.btn-copy{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);font-weight:600;border-radius:12px;
+}
+.btn-share:hover{border-color:var(--wa);color:var(--wa-dark);background:#f2fbf5}
+.btn-copy:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}
+
+/* Cupons */
+.coupon-count{background:var(--accent-soft);color:var(--accent-text)}
+.coupon-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow)}
+.coupon-off{color:var(--brand)}
+.coupon-valid{color:var(--accent-text)}
+.coupon-code{background:var(--accent-soft);color:var(--accent-text);border:2px dashed var(--accent)}
+.coupon-copy{background:var(--brand);border-radius:12px}
+.coupon-copy:hover{background:var(--brand-hover)}
+
+/* Faixa WhatsApp */
+.wa-band{background:#0B3D2E;border-radius:24px}
+.wa-band .btn-wa{background:#fff;color:var(--brand)}
+.wa-band .btn-wa:hover{background:#eef7f1}
+.wa-msg{background:#ffffff}
+
+/* Guias e textos */
+.guide-card{border-radius:var(--radius)}
+.guide-card .kicker{color:var(--accent-text)}
+
+/* Rodape profissional */
+footer.site{background:var(--brand);border-top:0;color:#dcebe2;margin-top:56px;padding:44px 0 36px}
+.foot-grid{gap:44px}
+.foot-about{max-width:340px}
+.foot-about .logo b{color:#fff}
+.foot-about .logo small{color:#a9c4b4}
+.foot-about p{color:#c4d9cd;font-size:.93rem;line-height:1.65;margin:14px 0 0}
+footer.site .foot-grid h4{color:#fff}
+footer.site .foot-grid nav a{color:#c4d9cd}
+footer.site .foot-grid nav a:hover{color:#fff}
+.disclosure{color:#a9c4b4;border-top:1px solid rgba(255,255,255,.16)}
+.disclosure b{color:#dcebe2}
+.toast{background:var(--brand);color:#fff}
+
+/* Mobile */
+@media (max-width:980px){
+  .header-search{order:5;flex:1 1 100%;max-width:none}
+  nav.main{order:6;width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  nav.main::-webkit-scrollbar{display:none}
+  .btn-wa-header{margin-left:auto}
+}
+@media (max-width:760px){
+  .hero{padding:26px 0 6px}
+  .trust-bar{grid-template-columns:1fr;gap:12px;padding:16px}
+  .chip-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+  .chip-row::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+  .chip-row .lbl{flex:none;min-width:0;width:auto;margin-bottom:0}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card-body{padding:12px 12px 14px;gap:6px}
+  .card h3{font-size:.87rem}
+  .price-now{font-size:1.12rem}
+  .btn-offer{font-size:.9rem;padding:10px 8px}
+  .btn-share,.btn-copy{font-size:.8rem;min-height:2.35rem;padding:6px 4px}
+  .coupon-cards{grid-template-columns:1fr}
+  .btn-wa-header{padding:10px 14px;font-size:.88rem}
+  .logo small{display:none}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr 1fr}
+  .wrap{padding:0 12px}
+}
 </style>
 </head>
   <body>
@@ -396,12 +561,14 @@
           <span class="logo-mark" aria-hidden="true">%</span>
           <span><b>Desconto na Hora</b><small>Ofertas selecionadas todo dia</small></span>
         </a>
+        <div class="header-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="search" placeholder="Buscar produto… (ex.: air fryer, tênis, JBL)" aria-label="Buscar produto" /></div>
         <nav class="main" aria-label="Navegação principal">
           <a href="#/ofertas" data-nav="ofertas">Ofertas</a>
           <a href="#/guias" data-nav="guias">Guias de compra</a>
           <a href="#/sobre" data-nav="sobre">Sobre</a>
           <a href="#/contato" data-nav="contato">Contato</a>
         </nav>
+        <a class="btn-wa-header" href="https://whatsapp.com/channel/0029Vb9DrSC1t90lbgU6LC23" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.7-1-4-1.6-6.5-5.6-6.7-5.9-.2-.3-1.6-2.1-1.6-4s.9-2.8 1.3-3.2c.4-.4.9-.5 1.2-.5h.9c.3 0 .7 0 1 1.2l.4 1c.1.3.1.6 0 .9l-.5.7-.5.6c-.2.2-.3.4-.1.8.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.4.2.6.1.8-.1l1-1.2c.3-.3.5-.3.9-.1l2.1 1c.4.2.7.3.8.5 0 .1 0 .7-.2 1.2Z"/></svg>Canal do WhatsApp</a>
       </div>
     </header>
 
@@ -412,7 +579,7 @@
           <section class="hero">
             <div class="hero-text">
               <h1>Ofertas de verdade do <span class="hl">Mercado Livre</span> e da <span class="hl">Shopee</span>, num lugar só.</h1>
-              <p class="lead">Todo dia selecionamos promoções do Mercado Livre e da Shopee — só entra aqui o que está com preço realmente bom e com link de afiliado verificado.</p>
+              <p class="lead">Ofertas e cupons verificados do Mercado Livre e da Shopee, atualizados todos os dias. Você compra direto na loja, com a mesma segurança de sempre.</p>
               <div class="hero-ctas">
                 <button class="btn btn-wa" id="cta-group-hero" type="button">
                   <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.7-1-4-1.6-6.5-5.6-6.7-5.9-.2-.3-1.6-2.1-1.6-4s.9-2.8 1.3-3.2c.4-.4.9-.5 1.2-.5h.9c.3 0 .7 0 1 1.2l.4 1c.1.3.1.6 0 .9l-.5.7-.5.6c-.2.2-.3.4-.1.8.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.4.2.6.1.8-.1l1-1.2c.3-.3.5-.3.9-.1l2.1 1c.4.2.7.3.8.5 0 .1 0 .7-.2 1.2Z"/></svg>
@@ -439,6 +606,13 @@
             </a>
           </section>
 
+          <!-- repaginada-2026-12-15 -->
+          <div class="trust-bar" aria-label="Como o site funciona">
+            <div class="trust-item"><span class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/><path d="M9.5 20v-5h5v5"/></svg></span><div><b>Lojas oficiais</b><span>Você compra direto no Mercado Livre e na Shopee, com a segurança da loja.</span></div></div>
+            <div class="trust-item"><span class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg></span><div><b>Preços conferidos</b><span>Cada oferta é revisada antes de entrar no site — nada de desconto inventado.</span></div></div>
+            <div class="trust-item"><span class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></span><div><b>Atualizado diariamente</b><span>Ofertas e cupons novos todos os dias, direto das lojas.</span></div></div>
+          </div>
+
           <section class="block" id="ofertas-lista">
             <div class="sec-head">
               <h2>Ofertas de hoje</h2>
@@ -450,7 +624,7 @@
               <div class="chip-row" id="cat-chips" role="group" aria-label="Filtrar por categoria"></div>
               <div class="chip-row" id="store-chips" role="group" aria-label="Filtrar por loja"></div>
               <div class="filter-tools">
-                <input type="search" id="search" placeholder="Buscar produto… (ex.: air fryer, tênis, JBL)" aria-label="Buscar produto" />
+                <span class="sort-label">Ordenar:</span>
                 <select id="sort" aria-label="Ordenar ofertas">
                   <option value="discount">Maior desconto</option>
                   <option value="price-asc">Menor preço</option>
@@ -1553,9 +1727,9 @@
                 <button class="btn btn-wa" id="cta-group-band" type="button">Entrar no canal do WhatsApp</button>
               </div>
               <div class="wa-phone" aria-hidden="true">
-                <div class="wa-msg"><b>🔥 ACHADINHO DO DIA</b>iPhone 13 128GB branco — de R$ 3.697 por R$ 2.759 no Pix, no Mercado Livre. Corre que esgota!<span class="time">09:41</span></div>
-                <div class="wa-msg"><b>📱 Poco X8 Pro 256GB</b>De R$ 5.261 por R$ 2.667 na Shopee. Versão global, com NF.<span class="time">11:15</span></div>
-                <div class="wa-msg"><b>🔧 Parafusadeira Nakasaki 25V</b>De R$ 189 por R$ 91,20 na Shopee. Com bateria e maleta.<span class="time">14:02</span></div>
+                <div class="wa-msg"><b>Achadinho do dia</b>iPhone 13 128GB branco — de R$ 3.697 por R$ 2.759 no Pix, no Mercado Livre. Corre que esgota!<span class="time">09:41</span></div>
+                <div class="wa-msg"><b>Poco X8 Pro 256GB</b>De R$ 5.261 por R$ 2.667 na Shopee. Versão global, com NF.<span class="time">11:15</span></div>
+                <div class="wa-msg"><b>Parafusadeira Nakasaki 25V</b>De R$ 189 por R$ 91,20 na Shopee. Com bateria e maleta.<span class="time">14:02</span></div>
               </div>
             </div>
           </section>
@@ -1664,6 +1838,11 @@
     <footer class="site">
       <div class="wrap">
         <div class="foot-grid">
+          <div class="foot-about" data-repaginada="about">
+            <a class="logo" href="#/ofertas" aria-label="Desconto na Hora — página inicial"><span class="logo-mark" aria-hidden="true">%</span><span><b>Desconto na Hora</b><small>Ofertas selecionadas todo dia</small></span></a>
+            <p>O Desconto na Hora reúne ofertas e cupons do Mercado Livre e da Shopee, conferidos todos os dias, para você economizar sem perder tempo procurando.</p>
+          </div>
+
           <div>
             <h4>Navegação</h4>
             <nav>
@@ -1685,8 +1864,15 @@
               <a href="#/ofertas">Mercado Livre · Shopee</a>
             </nav>
           </div>
+                  <div data-repaginada="social">
+            <h4>Redes sociais</h4>
+            <nav>
+              <a href="https://whatsapp.com/channel/0029Vb9DrSC1t90lbgU6LC23" target="_blank" rel="noopener">Canal do WhatsApp</a>
+              <a href="https://www.instagram.com/desc.ontonahora/" target="_blank" rel="noopener">Instagram @desc.ontonahora</a>
+            </nav>
+          </div>
         </div>
-        <p class="disclosure"><b>Transparência:</b> o Desconto na Hora participa de programas de afiliados. Ao comprar pelos links das ofertas, você paga o mesmo preço e o site recebe uma comissão da loja. Preços e estoques são das lojas e podem mudar a qualquer momento — vale sempre o preço exibido na página do produto no momento da compra.</p>
+        <p class="disclosure"><b>Transparência:</b> alguns links são de afiliado — você não paga nada a mais e ajuda o site a continuar. Preços e estoques são das lojas e podem mudar a qualquer momento; vale sempre o preço exibido na página do produto no momento da compra.</p>
       </div>
     </footer>
 
@@ -2621,7 +2807,7 @@
             "<div class='card-img'><img src='" + esc(p.img) + "' alt='" + esc(p.name) + "' loading='lazy' onerror=\"this.onerror=null;this.src=\'data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27600%27 height=%27450%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%23eef0ea%27/%3E%3Ctext x=%2750%25%27 y=%2754%25%27 font-size=%2764%27 text-anchor=%27middle%27 fill=%27%230f5c3f%27 font-family=%27sans-serif%27 font-weight=%27bold%27%3E%25%3C/text%3E%3C/svg%3E\'\" />" +
             (p.off > 0 ? "<span class='badge-off'>-" + p.off + "%</span>" : "") + "</div>" +
             "<div class='card-body'>" +
-              "<span class='store-tag'>" + esc(p.store) + "</span>" +
+              "<span class='store-tag " + (p.store === "Shopee" ? "store-shopee" : "store-ml") + "'>" + esc(p.store) + "</span>" +
               "<h3>" + esc(p.name) + "</h3>" +
               "<div>" + (p.price > p.sale ? "<span class='price-old'>" + fmt.format(p.price) + "</span><br />" : "") +
               "<span class='price-now'>" + fmt.format(p.sale) + (p.pix ? " <small>no Pix</small>" : "") + "</span></div>" +
