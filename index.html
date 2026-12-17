@@ -647,10 +647,28 @@ footer.site .foot-grid nav a:hover{color:#fff}
             <div class="coupon-group">
               <div class="coupon-group-head">
                 <h3>Mercado Livre</h3>
-                <span class="coupon-count">112 cupons</span>
+                <span class="coupon-count">114 cupons</span>
               </div>
               <p class="validity">Aplique no carrinho antes de fechar a compra</p>
               <div class="coupon-cards">
+              <article class="coupon-card">
+                <p class="coupon-off">R$ 220 OFF</p>
+                <p class="coupon-desc">R$ 220 OFF em TVs e Celulares, em compras acima de R$ 1.599 (válido até 17/12/2026)</p>
+                <p class="coupon-valid">Válido até 17/12/2026</p>
+                <div class="coupon-foot">
+                  <span class="coupon-code">MNIFLI</span>
+                  <button class="coupon-copy" type="button" data-coupon="MNIFLI">Copiar código</button>
+                </div>
+              </article>
+              <article class="coupon-card">
+                <p class="coupon-off">10% OFF</p>
+                <p class="coupon-desc">10% OFF em Livros e Jogos, em compras acima de R$ 80 (desconto máx. R$ 30, válido até 17/12/2026)</p>
+                <p class="coupon-valid">Válido até 17/12/2026</p>
+                <div class="coupon-foot">
+                  <span class="coupon-code">MELI12</span>
+                  <button class="coupon-copy" type="button" data-coupon="MELI12">Copiar código</button>
+                </div>
+              </article>
               <article class="coupon-card">
                 <p class="coupon-off">15% OFF</p>
                 <p class="coupon-desc">15% OFF em produtos elegíveis (desconto máx. R$ 500, válido até 20/12/2026)</p>
@@ -3054,6 +3072,7 @@ footer.site .foot-grid nav a:hover{color:#fff}
         var text = "🔥 *" + p.name + "*\n💸 De " + fmt.format(p.price) + " por *" + fmt.format(p.sale) + "*\n🏪 " + p.store + "\n🛒 " + p.url;
         window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank", "noopener");
       });
+
 
       grid.addEventListener("click", function (e) {
         var b = e.target.closest("[data-copy-offer]");
