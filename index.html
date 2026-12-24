@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="dark" />
     <meta name="description" content="Desconto na Hora: ofertas e cupons do Mercado Livre e da Shopee — tecnologia, casa, moda e beleza — com canal no WhatsApp para você não perder nenhuma promoção." />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23FF8C1A%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2738%27 font-family=%27Arial,sans-serif%27 font-weight=%27bold%27 fill=%27white%27 text-anchor=%27middle%27%3E%25%3C/text%3E%3C/svg%3E" />
     <title>Desconto na Hora — Ofertas do Mercado Livre e da Shopee</title>
     <link rel="canonical" href="https://ofertadescontonahora.com.br/" />
-    <meta name="theme-color" content="#0B3D2E" />
+    <meta name="theme-color" content="#34383f" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Desconto na Hora" />
     <meta property="og:title" content="Desconto na Hora — Ofertas do Mercado Livre e da Shopee" />
@@ -360,7 +360,6 @@
       .btn-wa { box-shadow: 0 6px 18px rgba(15,92,63,.28); }
     </style>
 
-
 <style id="repaginada-css">
 /* ===== Repaginada 15/12/2026 — visual claro e confiavel ===== */
 :root{
@@ -545,6 +544,160 @@ footer.site .foot-grid nav a:hover{color:#fff}
 @media (max-width:420px){
   .grid{grid-template-columns:1fr 1fr}
   .wrap{padding:0 12px}
+}
+/* ===== Cinza escuro + lista compacta — aprovado por Erick em 24/12/2026 ===== */
+:root{
+  --bg:#34383f; --surface:#40454e; --surface-2:#4a505a;
+  --ink:#f5f7f8; --ink-soft:#ccd3db; --line:#5a616c;
+  --brand:#1fae62; --brand-dark:#25c06e; --brand-hover:#25c06e;
+  --brand-light:#173b2a;
+  --accent:#ff8c1a; --accent-hover:#ffa040; --accent-ink:#2b1600;
+  --accent-soft:#3d2c17; --accent-text:#ffb066;
+  --wa:#1fae62; --wa-dark:#178a4e;
+  --radius:12px;
+  --shadow:0 1px 3px rgba(0,0,0,.35);
+  --shadow-hover:0 4px 14px rgba(0,0,0,.45);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#34383f; --surface:#40454e; --surface-2:#4a505a;
+    --ink:#f5f7f8; --ink-soft:#ccd3db; --line:#5a616c;
+    --brand:#1fae62; --brand-dark:#25c06e; --brand-light:#173b2a;
+    --accent:#ff8c1a; --accent-soft:#3d2c17; --wa:#1fae62; --wa-dark:#178a4e;
+    --shadow:0 1px 3px rgba(0,0,0,.35); --shadow-hover:0 4px 14px rgba(0,0,0,.45);
+  }
+  .wa-band{background:#0f3d27}
+  .wa-msg{background:#40454e;color:#e8f0ea}
+}
+html{background:#34383f}
+body{background:var(--bg);color:var(--ink)}
+a{color:#5fd598}
+::selection{background:#5a3d16;color:#fff}
+
+/* Header escuro compacto */
+header.site{background:rgba(52,56,63,.97);border-bottom:1px solid var(--line);box-shadow:0 1px 8px rgba(0,0,0,.35)}
+.header-in{padding:10px 0;gap:10px}
+.logo b{color:#fff}
+.logo small{color:var(--ink-soft)}
+.header-search input[type="search"]{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.header-search input[type="search"]::placeholder{color:#a8b0ba}
+.header-search input[type="search"]:focus{background:var(--surface-2);border-color:var(--accent)}
+nav.main a{color:var(--ink-soft)}
+nav.main a:hover{background:var(--surface-2);color:#fff}
+nav.main a.active{background:var(--brand-light);color:#5fd598}
+
+/* Hero curto */
+.hero{padding:24px 0 6px;gap:24px}
+.hero-text h1{color:#fff;font-size:clamp(1.55rem,3.4vw,2.3rem)}
+.hero-text h1 .hl{color:#5fd598;box-shadow:inset 0 -.32em 0 rgba(255,140,26,.45)}
+.hero p.lead{color:var(--ink-soft)}
+.hero .btn-ghost{background:var(--surface);color:#5fd598;border-color:var(--line)}
+.hero .hero-stats{border-top-color:var(--line);margin-top:18px;padding-top:14px}
+.hero .hero-stats div{background:var(--surface);border-color:var(--line);padding:9px 13px}
+.hero .hero-stats div b{color:#5fd598}
+.hero-featured{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.hero-featured-img{background:#fff}
+.hero-featured-body .label{color:var(--accent-text)}
+.hero-featured-body h3{color:#fff}
+.hero-featured-prices .old{color:var(--ink-soft)}
+.hero-featured-prices .now{color:#5fd598}
+.hero-featured-prices .off{background:var(--brand-light);color:#5fd598}
+
+/* Confianca */
+.trust-bar{background:var(--surface);border-color:var(--line);padding:14px 16px;margin:18px 0 0}
+.trust-ico{background:var(--brand-light);color:#5fd598;width:34px;height:34px}
+.trust-item b{color:#fff}
+.trust-item span{color:var(--ink-soft)}
+
+/* Secoes */
+section.block{padding:22px 0}
+.sec-head h2{color:#fff}
+.sec-head p,.updated-note{color:var(--ink-soft)}
+
+/* Filtros compactos */
+.filters{background:var(--surface);border:1px solid var(--line);padding:11px 12px;gap:8px;margin-bottom:14px;border-radius:14px}
+.chip{background:var(--surface-2);border-color:var(--line);color:var(--ink);padding:6px 12px;min-height:2rem;font-size:.86rem}
+.chip:hover{border-color:var(--brand);color:#5fd598}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-tools select,.filter-tools input[type="search"]{background:var(--surface-2);border-color:var(--line);color:var(--ink);padding:8px 14px}
+.sort-label{color:var(--ink-soft)}
+
+/* ===== LISTA COMPACTA DE PRODUTOS ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:8px}
+.card{background:#40454e;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.card:hover{box-shadow:var(--shadow-hover);transform:none;border-color:#6b727d}
+.card>a{display:flex;align-items:stretch}
+.card-img{flex:0 0 96px;width:96px;aspect-ratio:auto;background:#fff;border-bottom:0;border-right:1px solid var(--line);position:relative}
+.card-img img{width:96px;height:100%;min-height:96px;object-fit:contain;padding:6px}
+.badge-off{position:absolute;top:6px;left:6px;background:var(--accent);color:var(--accent-ink);font-size:.72rem;font-weight:800;padding:2px 7px;border-radius:999px;z-index:2}
+.card-body{padding:8px 11px 7px;gap:2px;min-width:0;flex:1}
+.store-tag{align-self:flex-start;font-size:.66rem;font-weight:700;letter-spacing:.04em;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-soft)}
+.store-tag.store-ml{background:#3d3812;color:#ffe45c;border-color:#6b621f}
+.store-tag.store-shopee{background:#40231a;color:#ff9d7a;border-color:#6e3a28}
+.card h3{color:#f2f4f3;font-size:.9rem;line-height:1.32;font-weight:600;min-height:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-body>div br{display:none}
+.price-old{color:#b6bec8;text-decoration:line-through;font-size:.8rem;margin-right:7px}
+.price-now{color:#3ddc84;font-size:1.12rem;font-weight:800;line-height:1.15}
+.price-now small{color:#5fd598;font-size:.72rem}
+.price-note{color:var(--ink-soft);font-size:.78rem;margin:0}
+.card-actions{margin-top:5px;padding-top:0;display:flex}
+.btn-offer{background:var(--accent);color:var(--accent-ink);font-weight:800;border-radius:9px;font-size:.86rem;padding:7px 16px;min-height:2rem;display:inline-flex;align-items:center}
+.card:hover .btn-offer{background:var(--accent-hover)}
+.card>div{padding:0 11px 9px 107px!important}
+.btn-share,.btn-copy{background:transparent;border:1.5px solid var(--line);color:var(--ink-soft);font-weight:600;border-radius:9px;font-size:.78rem;min-height:1.9rem;padding:4px 10px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.btn-share:hover{border-color:var(--wa);color:#5fd598;background:rgba(31,174,98,.12)}
+.btn-copy:hover{border-color:var(--brand);color:#5fd598;background:var(--brand-light)}
+.empty-msg{color:var(--ink-soft)}
+
+/* Cupons compactos escuros */
+.coupon-count{background:var(--accent-soft);color:var(--accent-text)}
+.coupon-group-head h3{color:#fff}
+.validity{color:var(--ink-soft)}
+.coupon-cards{gap:8px}
+.coupon-card{background:#40454e;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:12px 14px}
+.coupon-off{color:#3ddc84}
+.coupon-desc{color:var(--ink)}
+.coupon-valid{color:var(--accent-text)}
+.coupon-code{background:var(--accent-soft);color:var(--accent-text);border:2px dashed var(--accent)}
+.coupon-copy{background:var(--brand);color:#fff;border-radius:9px}
+.coupon-copy:hover{background:var(--wa-dark);color:#fff}
+
+/* WhatsApp / guias / textos / rodape */
+.wa-band{background:#0f3d27;border-radius:18px}
+.wa-band .btn-wa{background:#fff;color:#0f3d27}
+.wa-msg{background:#40454e;color:#e8f0ea}
+.guide-card{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.guide-card h3{color:#fff}
+.guide-card p{color:var(--ink-soft)}
+.guide-card .kicker{color:var(--accent-text)}
+.block.prose{color:var(--ink)}
+.block.prose h2,.block.prose h3{color:#fff}
+.block.prose p,.block.prose li{color:var(--ink-soft)}
+footer.site{background:#2b2f35;color:#c9d1d9;margin-top:40px}
+footer.site .logo b{color:#fff}
+.foot-about p{color:#9aa3ae}
+footer.site .foot-grid nav a{color:#c9d1d9}
+.disclosure{color:#8b939e}
+.toast{background:var(--brand);color:#fff}
+
+/* Celular: uma linha por oferta, muitas por tela */
+@media (max-width:760px){
+  .wrap{padding:0 12px}
+  .hero{padding:16px 0 2px}
+  .hero-featured{display:none}
+  .trust-bar{grid-template-columns:1fr;gap:9px;padding:12px 14px}
+  .grid{grid-template-columns:1fr;gap:7px}
+  .card-img{flex-basis:88px;width:88px}
+  .card-img img{width:88px;min-height:88px}
+  .card>div{padding-left:99px!important}
+  .card h3{font-size:.87rem}
+  .price-now{font-size:1.05rem}
+  .coupon-cards{grid-template-columns:1fr}
+  .btn-wa-header{padding:9px 13px;font-size:.86rem}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .wrap{padding:0 10px}
 }
 </style>
 </head>
